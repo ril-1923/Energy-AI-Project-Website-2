@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feedback - CleanPower Solutions</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400;0,600;1,400;1,600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="feedback-page">
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top solid-nav">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-bolt text-warning"></i> CleanPower
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="login.html">Login</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="btn btn-cta ms-2" href="contact.html">Get a Quote</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Feedback Header -->
+    <section class="feedback-header">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center">
+                    <h1 class="display-4 fw-bold text-dark mb-4 fade-in"><em>Share Your Feedback</em></h1>
+                    <p class="lead text-dark-50 fade-in">Help us improve our services and customer experience</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Feedback Form Section -->
+    <section class="feedback-form-section py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-10 mx-auto">
+                    <div class="feedback-form-card fade-in-up">
+                        <div class="row">
+                            <div class="col-lg-8">
+                                <h2 class="mb-4"><em>Tell Us About Your Experience</em></h2>
+                                <form id="feedbackForm">
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label for="customerName" class="form-label">Your Name *</label>
+                                            <input type="text" class="form-control" id="customerName" required>
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label for="customerEmail" class="form-label">Email Address *</label>
+                                            <input type="email" class="form-control" id="customerEmail" required>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="row">
+                                        <div class="col-md-6 mb-3">
+                                            <label for="serviceUsed" class="form-label">Service Used</label>
+                                            <select class="form-select" id="serviceUsed">
+                                                <option value="">Select a service</option>
+                                                <option value="solar">Solar Energy Installation</option>
+                                                <option value="wind">Wind Power System</option>
+                                                <option value="storage">Energy Storage Solution</option>
+                                                <option value="consultation">Energy Consultation</option>
+                                                <option value="maintenance">Maintenance Service</option>
+                                                <option value="other">Other</option>
+                                            </select>
+                                        </div>
+                                        <div class="col-md-6 mb-3">
+                                            <label for="projectDate" class="form-label">Project Completion Date</label>
+                                            <input type="date" class="form-control" id="projectDate">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="mb-4">
+                                        <label class="form-label">Overall Satisfaction Rating *</label>
+                                        <div class="rating-stars" id="overallRating">
+                                            <i class="fas fa-star" data-rating="1"></i>
+                                            <i class="fas fa-star" data-rating="2"></i>
+                                            <i class="fas fa-star" data-rating="3"></i>
+                                            <i class="fas fa-star" data-rating="4"></i>
+                                            <i class="fas fa-star" data-rating="5"></i>
+                                        </div>
+                                        <small class="text-muted">Click to rate (1-5 stars)</small>
+                                        <input type="hidden" id="overallRatingValue" required>
+                                    </div>
+                                    
+                                    <div class="row mb-4">
+                                        <div class="col-md-4 mb-3">
+                                            <label class="form-label">Service Quality</label>
+                                            <div class="rating-stars service-rating" data-category="quality">
+                                                <i class="fas fa-star" data-rating="1"></i>
+                                                <i class="fas fa-star" data-rating="2"></i>
+                                                <i class="fas fa-star" data-rating="3"></i>
+                                                <i class="fas fa-star" data-rating="4"></i>
+                                                <i class="fas fa-star" data-rating="5"></i>
+                                            </div>
+                                            <input type="hidden" id="qualityRating">
+                                        </div>
+                                        <div class="col-md-4 mb-3">
+                                            <label class="form-label">Communication</label>
+                                            <div class="rating-stars service-rating" data-category="communication">
+                                                <i class="fas fa-star" data-rating="1"></i>
+                                                <i class="fas fa-star" data-rating="2"></i>
+                                                <i class="fas fa-star" data-rating="3"></i>
+                                                <i class="fas fa-star" data-rating="4"></i>
+                                                <i class="fas fa-star" data-rating="5"></i>
+                                            </div>
+                                            <input type="hidden" id="communicationRating">
+                                        </div>
+                                        <div class="col-md-4 mb-3">
+                                            <label class="form-label">Timeliness</label>
+                                            <div class="rating-stars service-rating" data-category="timeliness">
+                                                <i class="fas fa-star" data-rating="1"></i>
+                                                <i class="fas fa-star" data-rating="2"></i>
+                                                <i class="fas fa-star" data-rating="3"></i>
+                                                <i class="fas fa-star" data-rating="4"></i>
+                                                <i class="fas fa-star" data-rating="5"></i>
+                                            </div>
+                                            <input type="hidden" id="timelinessRating">
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="mb-3">
+                                        <label for="positiveAspects" class="form-label">What did you like most about our service?</label>
+                                        <textarea class="form-control" id="positiveAspects" rows="3" placeholder="Tell us what we did well..."></textarea>
+                                    </div>
+                                    
+                                    <div class="mb-3">
+                                        <label for="improvements" class="form-label">How can we improve?</label>
+                                        <textarea class="form-control" id="improvements" rows="3" placeholder="Your suggestions for improvement..."></textarea>
+                                    </div>
+                                    
+                                    <div class="mb-4">
+                                        <label for="additionalComments" class="form-label">Additional Comments</label>
+                                        <textarea class="form-control" id="additionalComments" rows="4" placeholder="Any other feedback you'd like to share..."></textarea>
+                                    </div>
+                                    
+                                    <div class="mb-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="recommendUs">
+                                            <label class="form-check-label" for="recommendUs">
+                                                <strong>I would recommend CleanPower Solutions to others</strong>
+                                            </label>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="mb-4">
+                                        <div class="form-check">
+                                            <input class="form-check-input" type="checkbox" id="allowTestimonial">
+                                            <label class="form-check-label" for="allowTestimonial">
+                                                I allow CleanPower Solutions to use my feedback as a testimonial
+                                            </label>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="text-center">
+                                        <button type="submit" class="btn btn-success btn-lg px-5">
+                                            <i class="fas fa-paper-plane me-2"></i>Submit Feedback
+                                        </button>
+                                    </div>
+                                </form>
+                            </div>
+                            <div class="col-lg-4">
+                                <div class="feedback-info">
+                                    <h4><em>Why Your Feedback Matters</em></h4>
+                                    <div class="feedback-benefit">
+                                        <i class="fas fa-chart-line text-success"></i>
+                                        <div>
+                                            <h6>Improve Our Services</h6>
+                                            <p>Your insights help us enhance our renewable energy solutions</p>
+                                        </div>
+                                    </div>
+                                    <div class="feedback-benefit">
+                                        <i class="fas fa-users text-primary"></i>
+                                        <div>
+                                            <h6>Help Other Customers</h6>
+                                            <p>Your experience guides future clients in their energy decisions</p>
+                                        </div>
+                                    </div>
+                                    <div class="feedback-benefit">
+                                        <i class="fas fa-leaf text-success"></i>
+                                        <div>
+                                            <h6>Advance Sustainability</h6>
+                                            <p>Better services mean more successful renewable energy adoptions</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="mt-4 p-3 bg-light rounded">
+                                        <h6><em>Quick Stats</em></h6>
+                                        <div class="stat-item mb-2">
+                                            <strong>98%</strong> Customer Satisfaction
+                                        </div>
+                                        <div class="stat-item mb-2">
+                                            <strong>500+</strong> Projects Completed
+                                        </div>
+                                        <div class="stat-item">
+                                            <strong>4.9/5</strong> Average Rating
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recent Reviews -->
+    <section class="recent-reviews py-5 bg-light">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto">
+                    <h3 class="text-center mb-5"><em>Recent Customer Reviews</em></h3>
+                    <div class="row">
+                        <div class="col-md-6 mb-4">
+                            <div class="review-card">
+                                <div class="review-stars mb-2">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                                <p class="review-text">"Exceptional service from start to finish. Our solar installation exceeded expectations and the team was professional throughout."</p>
+                                <div class="review-author">
+                                    <strong>- Maria Santos</strong>
+                                    <small class="text-muted">Solar Installation</small>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-md-6 mb-4">
+                            <div class="review-card">
+                                <div class="review-stars mb-2">
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                    <i class="fas fa-star text-warning"></i>
+                                </div>
+                                <p class="review-text">"The wind energy system has been fantastic. Great communication and follow-up support. Highly recommend!"</p>
+                                <div class="review-author">
+                                    <strong>- James Wilson</strong>
+                                    <small class="text-muted">Wind Power System</small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-bolt text-warning"></i> CleanPower Solutions
+                    </h5>
+                    <p>Leading the way in renewable energy solutions for a sustainable future.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-linkedin"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 mb-4">
+                    <h6 class="mb-3">Quick Links</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="services.html" class="footer-link">Services</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                        <li><a href="feedback.html" class="footer-link">Feedback</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h6 class="mb-3">Services</h6>
+                    <ul class="list-unstyled">
+                        <li><a href="services.html" class="footer-link">Solar Energy</a></li>
+                        <li><a href="services.html" class="footer-link">Wind Power</a></li>
+                        <li><a href="services.html" class="footer-link">Energy Storage</a></li>
+                        <li><a href="services.html" class="footer-link">Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 mb-4">
+                    <h6 class="mb-3">Contact Info</h6>
+                    <ul class="list-unstyled">
+                        <li><i class="fas fa-map-marker-alt me-2"></i> 123 Green Street, Eco City</li>
+                        <li><i class="fas fa-phone me-2"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope me-2"></i> info@cleanpower.com</li>
+                    </ul>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2025 CleanPower Solutions. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0">Powered by renewable energy ⚡</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
